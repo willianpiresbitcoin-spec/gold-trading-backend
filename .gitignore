@@ -1,0 +1,42 @@
+# Ambiente virtual
+venv/
+env/
+ENV/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribuições / pacotes
+dist/
+build/
+*.egg-info/
+
+# Arquivos de configuração local
+.env
+.env.local
+.env.*.local
+
+# Arquivos de modelo (grandes)
+models/
+*.pth
+*.pt
+*.h5
+*.bin
+
+# Banco de dados
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
